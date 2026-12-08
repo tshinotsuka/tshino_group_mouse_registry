@@ -296,10 +296,10 @@ sk5,,collab,M,wt,2025-12-25,2026-04-07,,,WT154
 sk6,,collab,M,wt,2025-12-25,2026-04-07,,,WT155
 sk7,,collab,M,wt,2025-12-31,2026-04-15,,,WT152 骨から血が少し滲み出た
 sk8,,collab,M,aqp4ko,2025-09-07,2026-04-29,,,AQP4KO61
-sk9,,collab,M,aqp4ko,2025-09-07,,,,AQP4KO62 端のほう少し内出血
+sk9,,collab,M,aqp4ko,2025-09-07,2026-10-03,,,AQP4KO62 端のほう少し内出血
 sk10,,collab,F,aqp4ko,2025-09-07,2026-04-06,,,AQP4KO65
 sk11,,collab,M,wt,2026-02-12,2026-04-07,other,,6w260324
-sk12,,collab,M,wt,2026-02-12,,,,WT169  6w260324
+sk12,,collab,M,wt,2026-02-12,2026-10-02,,,WT169  6w260324
 sk13,,collab,M,wt,2026-03-05,,,,WT178
 sk14,,collab,M,wt,2026-03-05,2026-05-11,other,,WT170
 sk15,,collab,M,cagegfp,2025-12-17,2026-04-24,,,CAG-EGFP#137
@@ -309,14 +309,14 @@ sk18,,collab,M,wt,2026-03-05,2026-04-28,other,,WT173
 sk19,,collab,M,wt,2026-03-05,2026-04-28,other,,WT179
 sk20,,collab,M,cagegfp_aqp4ko,2026-02-28,2026-05-11,,,#92
 sk21,,collab,M,cagegfp,2026-02-14,,,,#146 カバーガラスの下に少し気泡が入った
-sk22,cagegfp_aqp4ko-95,collab,M,cagegfp_aqp4ko,2026-03-10,2026-09-10,,,#95
+sk22,cagegfp_aqp4ko-95,collab,M,cagegfp_aqp4ko,2026-03-10,2026-07-09,,,#95
 sk23,,collab,M,cagegfp,2026-02-14,,,,#147
 sk24,,collab,F,cagegfp,2025-12-17,,,,#140
 sk25,wt-175,collab,M,wt,2026-03-05,2026-06-23,,,#175
-sk26,cagegfp_aqp4ko-96,collab,M,cagegfp_aqp4ko,2026-03-10,,,,#96 カバーガラスの下に一部気泡が入った
+sk26,cagegfp_aqp4ko-96,collab,M,cagegfp_aqp4ko,2026-03-10,2026-10-06,,,#96 カバーガラスの下に一部気泡が入った
 sk27,wt-176,collab,M,wt,2026-03-05,2026-07-30,PFA_perfusion,,#176
 sk28,aqp4ko-67,collab,M,aqp4ko,2026-01-29,,,,#67
-sk29,,collab,M,aqp4ko,2026-01-29,,,,#68
+sk29,,collab,M,aqp4ko,2026-01-29,2026-09-17,,,#68
 sk30,,collab,M,aqp4ko,2026-01-29,,,,#69
 sk31,,collab,F,cagegfp,2026-02-14,2026-06-08,,,#150 surgery中に死亡
 sk32,,collab,F,cagegfp,2025-12-17,,,,#142
@@ -337,14 +337,46 @@ sk45,wt-193,collab,M,wt,2026-06-03,2026-07-21,PFA_immersion,,
 sk46,wt-194,collab,M,wt,2026-06-03,2026-07-27,PFA_immersion,,
 sk47,wt-195,collab,M,wt,2026-06-03,,,,
 sk48,wt-201,collab,M,wt,2026-06-03,2026-08-03,PFA_immersion,,
-sk49,wt-204,collab,M,wt,2026-06-25,,,,
+sk49,wt-204,collab,M,wt,2026-06-25,2026-09-11,PFA_immersion,,
 sk50,5xfad-136,collab,F,5xfad,2026-06-06,2026-08-18,PFA_perfusion,APP:-/-; PS1:-/-,
 sk51,aqp4ko-96,collab,F,aqp4ko,2026-05-19,2026-08-18,PFA_perfusion,AQP4:-/-,
-sk52,wt-205,collab,M,wt,2026-06-25,,,,
-sk53,wt-206,collab,M,wt,2026-06-25,,,,
-sk54,aqp4ko-97,collab,M,aqp4ko,2026-07-07,,,,
-sk55,aqp4ko-98,collab,F,aqp4ko,2026-07-07,,,,
+sk52,wt-205,collab,M,wt,2026-06-25,2026-09-11,,,
+sk53,wt-206,collab,M,wt,2026-06-25,2026-09-18,,,
+sk54,aqp4ko-97,collab,M,aqp4ko,2026-07-07,2026-09-15,,,
+sk55,aqp4ko-98,collab,F,aqp4ko,2026-07-07,2026-09-18,,,
 sk56,aqp4ko-99,collab,F,aqp4ko,2026-07-07,,,,
 sk57,wt-207,collab,M,wt,2026-06-25,2026-08-25,PFA_immersion,,
 sk58,wt-208,collab,M,wt,2026-06-25,2026-08-25,PFA_immersion,,
 sk59,wt-209,collab,M,wt,2026-06-25,2026-08-25,PFA_immersion,,
+sk60,cagegfp_aqp4ko-98,collab,F,cagegfp_aqp4ko,2026-03-10,2026-10-01,none,AQP4:-/-; CAG-EGFP:+/+,
+sk61,cagegfp_aqp4ko-99,collab,F,cagegfp_aqp4ko,2026-03-10,,,AQP4:-/-; CAG-EGFP:+/+,
+hk1,wt-181,personal,F,wt,2026-02-25,,PFA_perfusion,,
+sk62,aqp4ko-100,collab,M,aqp4ko,2026-08-14,2026-12-02,,,
+sk63,aqp4ko-101,collab,M,aqp4ko,2026-08-14,2026-12-03,,AQP4:-/-,
+sk64,aqp4ko-102,collab,M,aqp4ko,2026-08-14,,,AQP4:-/-,
+sk65,wt-197,collab,M,wt,2026-06-03,2026-10-05,,,
+sk66,wt-198,collab,M,wt,2026-06-03,2026-10-06,PFA_immersion,,
+sk67,aqp4ko-103,collab,M,aqp4ko,2026-08-14,,,AQP4:-/-,
+hk2,wt-182,personal,F,wt,2026-02-25,,PFA_perfusion,,
+sk68,aqp4ko-104,collab,M,aqp4ko,2026-08-14,,,AQP4:-/-,
+sk69,aqp4ko-105,collab,M,aqp4ko,2026-08-14,,,AQP4:-/-,
+hk3,wt-184,personal,F,wt,2026-02-25,,,,
+sk70,wt-215,collab,M,wt,2026-08-26,2026-12-04,,,
+sk71,wt-216,collab,M,wt,2026-08-26,,,,
+hk4,wt-199,collab,M,wt,2026-06-03,2026-10-20,,,
+sk72,wt-217,collab,M,wt,2026-08-26,2026-10-26,PFA_immersion,,
+sk73,wt-227,collab,M,wt,2026-09-16,,,,
+sk74,wt-200,collab,M,wt,2026-06-03,,PFA_immersion,,
+sk75,wt-228,collab,M,wt,2026-09-16,,,,
+sk76,wt-229,collab,M,wt,2026-09-16,,,,
+sk77,wt-230,collab,M,wt,2026-09-16,,,,
+sk78,wt-210,collab,M,wt,2026-06-25,2026-11-09,PFA_immersion,,
+sk79,wt-211,collab,M,wt,2026-06-25,2026-11-10,none,,
+sk80,wt-212,collab,M,wt,2026-06-25,2026-11-12,none,,
+sk81,wt-218,collab,M,wt,2026-08-26,2026-11-16,PFA_immersion,,
+sk82,wt-219,collab,M,wt,2026-08-26,2026-11-16,PFA_immersion,,
+sk83,wt-220,collab,M,wt,2026-08-26,2026-11-17,PFA_immersion,,
+hk5,wt-221,collab,M,wt,2026-08-26,,PFA_immersion,,
+hk6,wt-223,collab,M,wt,2026-08-26,,PFA_perfusion,,
+sk84,wt-233,collab,M,wt,2026-10-07,2026-11-30,PFA_immersion,,
+sk85,wt-234,collab,M,wt,2026-10-07,2026-12-01,PFA_immersion,,
