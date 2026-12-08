@@ -44,7 +44,7 @@ VOCAB = [
     ("procedures","injection_route","injection_route"),
     ("procedures","site1_hemi","hemisphere"),("procedures","site2_hemi","hemisphere"),
 ]
-MOUSE_ID_RE = re.compile(r"^(ts|sk)[0-9]+$")
+MOUSE_ID_RE = re.compile(r"^(ts|sk|hk)[0-9]+$")
 BIRTH_ID_RE = re.compile(r"^[a-z0-9_]+-[0-9]+$")
 
 class Report:
@@ -103,7 +103,7 @@ def check(t,rep):
             for r,vv in _cells(df,pk):
                 if not MOUSE_ID_RE.match(vv):
                     fix=f" -> '{vv.lower()}'" if MOUSE_ID_RE.match(vv.lower()) else ""
-                    rep.err(f"[animals] mouse_id '{vv}' (row {r}) violates ^(ts|sk)[0-9]+$ lowercase{fix}")
+                    rep.err(f"[animals] mouse_id '{vv}' (row {r}) violates ^(ts|sk|hk)[0-9]+$ lowercase{fix}")
         if tab=="colony":
             for r,vv in _cells(df,pk):
                 if not BIRTH_ID_RE.match(vv): rep.err(f"[colony] birth_id '{vv}' (row {r}) violates <line_id>-<n> lowercase"); continue
